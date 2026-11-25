@@ -174,6 +174,12 @@ export default function PartyView({
           </div>
         </section>
 
+        {party.notice && (
+          <section className="card mt-6 text-center">
+            <p className="whitespace-pre-line text-zinc-700">{party.notice}</p>
+          </section>
+        )}
+
         <section className="card mt-6">
           {past ? <p className="text-center text-zinc-600">A festa já aconteceu. 🎈</p> : rsvp}
         </section>

@@ -42,6 +42,7 @@ function partyFields(form: FormData) {
     venueName: String(form.get("venueName") || "").trim(),
     address: String(form.get("address") || "").trim(),
     message: String(form.get("message") || "").trim() || null,
+    notice: String(form.get("notice") || "").trim() || null,
   };
 }
 

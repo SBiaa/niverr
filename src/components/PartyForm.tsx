@@ -124,6 +124,11 @@ export default function PartyForm({
         <label className="label">Mensagem para os convidados</label>
         <textarea name="message" rows={3} className="input" defaultValue={party?.message ?? ""} placeholder="Ex: Venha comemorar comigo! Traje: fantasia de super-herói 🦸" />
       </div>
+      <div>
+        <label className="label">Aviso em destaque</label>
+        <textarea name="notice" rows={3} className="input" defaultValue={party?.notice ?? ""} placeholder="Ex: 🍻 Os adultos podem trazer a sua cervejinha!" />
+        <p className="mt-1 text-xs text-zinc-500">Aparece num cartão separado, logo abaixo de data e local.</p>
+      </div>
       <SubmitButton>{submitLabel}</SubmitButton>
     </form>
       <PartyPreview formId="party-form" party={party} photos={photos ?? []} />

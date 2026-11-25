@@ -39,6 +39,7 @@ model Party {
   venueName    String
   address      String
   message      String?
+  notice       String?  // aviso em destaque no convite (ex: pode trazer bebida)
   waTemplate   String?  // texto da mensagem do WhatsApp (null = padrão); aceita {nome} {link} etc.
   waPublicTemplate String? // idem, para o link geral da festa
   coverUrl     String?

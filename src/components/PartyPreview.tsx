@@ -31,6 +31,7 @@ function draftFrom(form: FormData, base: Party | undefined): Party {
     venueName: s("venueName") || "Local da festa",
     address: s("address") || "Endereço",
     message: s("message").trim() || null,
+    notice: s("notice").trim() || null,
   };
 }
 
